@@ -5,9 +5,9 @@
 
 - 🌱 I’m currently learning **Intellegent System**
 
-- 🤝 I’m looking for help with **Obstrice imaging**
+- 🤝 I’m looking for help with **Obstetrics imaging**
 
-- 💬 Ask me about **Deep-Learning and computer vision**
+- 💬 Ask me about **Deep-Learning,computer vision and rdkit**
 
 - 📫 How to reach me **maximilianusronald82@gmail.com**
 
